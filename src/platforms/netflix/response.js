@@ -87,7 +87,7 @@ export async function processNetflixResponse({ request, response, settings, http
 		maxChars: settings.GeminiMaxChars,
 		concurrency: settings.GeminiConcurrency,
 		timeout: settings.GeminiTimeout,
-		largeEpisodeDeadlineMs: 5500,
+		largeEpisodeDeadlineMs: 10000,
 		fallbackToFree: settings.FallbackToFree,
 		httpRequest,
 		log: msg => log.warn(msg),

@@ -1,6 +1,6 @@
 {
   "name": "dualsubs-streaming-gemini",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Shadowrocket Gemini AI bilingual subtitle modules for Netflix (App + Web) and Apple TV (Native App)",
   "type": "module",
   "scripts": {

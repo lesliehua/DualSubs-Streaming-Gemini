@@ -1,7 +1,7 @@
 /*!
  * DualSubs: Streaming (Netflix + Apple TV, Gemini AI Edition for Shadowrocket) - netflix-response
- * Version: 1.0.0
- * Built: 2026-12-12T15:18:47.427Z
+ * Version: 1.0.1
+ * Built: 2026-12-12T19:23:07.918Z
  * License: Apache-2.0
  */
 (function () {
@@ -1973,7 +1973,7 @@ async function processNetflixResponse({ request, response, settings, httpRequest
 		maxChars: settings.GeminiMaxChars,
 		concurrency: settings.GeminiConcurrency,
 		timeout: settings.GeminiTimeout,
-		largeEpisodeDeadlineMs: 5500,
+		largeEpisodeDeadlineMs: 10000,
 		fallbackToFree: settings.FallbackToFree,
 		httpRequest,
 		log: msg => log.warn(msg),

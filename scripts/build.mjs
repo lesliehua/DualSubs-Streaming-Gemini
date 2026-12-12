@@ -116,10 +116,10 @@ fs.writeFileSync(path.join(DIST, "DualSubs.Netflix.Gemini.request.bundle.js"), r
 
 // 2. Release modules (Combined + AppleTV standalone + Netflix standalone)
 const relUrls = {
-	APPLETV_UTS_URL: `${releaseBaseUrl}/DualSubs.AppleTV.Gemini.uts.bundle.js`,
-	APPLETV_BRIDGE_URL: `${releaseBaseUrl}/DualSubs.AppleTV.Gemini.bridge.bundle.js`,
-	NETFLIX_REQUEST_URL: `${releaseBaseUrl}/DualSubs.Netflix.Gemini.request.bundle.js`,
-	NETFLIX_RESPONSE_URL: `${releaseBaseUrl}/DualSubs.Netflix.Gemini.response.bundle.js`,
+	APPLETV_UTS_URL: `${releaseBaseUrl}/DualSubs.AppleTV.Gemini.uts.bundle.js?v=${pkg.version}`,
+	APPLETV_BRIDGE_URL: `${releaseBaseUrl}/DualSubs.AppleTV.Gemini.bridge.bundle.js?v=${pkg.version}`,
+	NETFLIX_REQUEST_URL: `${releaseBaseUrl}/DualSubs.Netflix.Gemini.request.bundle.js?v=${pkg.version}`,
+	NETFLIX_RESPONSE_URL: `${releaseBaseUrl}/DualSubs.Netflix.Gemini.response.bundle.js?v=${pkg.version}`,
 };
 
 fs.writeFileSync(

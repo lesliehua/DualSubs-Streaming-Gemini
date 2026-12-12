@@ -21,7 +21,7 @@
 ✨ DualSubs.Netflix.Request = type=http-request, pattern=^https?:\/\/(.+)\.oca\.nflxvideo\.net\/\?o=\d+&v=\d+&e=\d+&t=.+, timeout=45, script-path={{NETFLIX_REQUEST_URL}}, argument=apiKey={{{apiKey}}}&model={{{model}}}&targetLang={{{targetLang}}}&position={{{position}}}&showOnly={{{showOnly}}}&thinkingLevel={{{thinkingLevel}}}&style={{{style}}}&fallback={{{fallback}}}
 
 # 4) 记录原生 App SegmentIndex 区间 + 网页版整集 TTML/WebVTT 实时翻译
-✨ DualSubs.Netflix.Response = type=http-response, pattern=^https?:\/\/(.+)\.oca\.nflxvideo\.net\/\?o=\d+&v=\d+&e=\d+&t=.+, requires-body=1, max-size=1048576, timeout=45, script-path={{NETFLIX_RESPONSE_URL}}, argument=apiKey={{{apiKey}}}&model={{{model}}}&targetLang={{{targetLang}}}&position={{{position}}}&showOnly={{{showOnly}}}&thinkingLevel={{{thinkingLevel}}}&style={{{style}}}&fallback={{{fallback}}}
+✨ DualSubs.Netflix.Response = type=http-response, pattern=^https?:\/\/(.+)\.oca\.nflxvideo\.net\/\?o=\d+&v=\d+&e=\d+&t=.+, requires-body=1, max-size=2097152, timeout=45, script-path={{NETFLIX_RESPONSE_URL}}, argument=apiKey={{{apiKey}}}&model={{{model}}}&targetLang={{{targetLang}}}&position={{{position}}}&showOnly={{{showOnly}}}&thinkingLevel={{{thinkingLevel}}}&style={{{style}}}&fallback={{{fallback}}}
 
 [MITM]
 hostname = %APPEND% *.oca.nflxvideo.net, uts-api.itunes.apple.com, hls-amt.itunes.apple.com

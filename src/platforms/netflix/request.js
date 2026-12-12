@@ -90,7 +90,7 @@ if (typeof $request !== "undefined" && typeof $response === "undefined" && typeo
 	const isInternal = Boolean(getHeader($request.headers, "X-DualSubs-Internal"));
 	const rangeMatch = !isInternal && reqMethod === "GET" && reqUa.includes("AppleCoreMedia") ? reqRange.match(/^bytes=(\d+)-(\d+)$/i) : null;
 
-	if (!rangeMatch || Number(rangeMatch[1]) < 150 || Number(rangeMatch[2]) > 1500000 || Number(rangeMatch[2]) - Number(rangeMatch[1]) + 1 > 160000) {
+	if (!rangeMatch || Number(rangeMatch[1]) < 150 || Number(rangeMatch[2]) > 3000000 || Number(rangeMatch[2]) - Number(rangeMatch[1]) + 1 > 260000) {
 		$done({});
 	} else {
 		const knownRanges = loadKnownSegmentRanges();

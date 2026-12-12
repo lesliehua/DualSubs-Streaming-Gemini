@@ -1,7 +1,7 @@
 /*!
  * DualSubs: Streaming (Netflix + Apple TV, Gemini AI Edition for Shadowrocket) - appletv-bridge
- * Version: 1.0.0
- * Built: 2026-12-12T15:18:47.426Z
+ * Version: 1.0.1
+ * Built: 2026-12-12T19:23:07.917Z
  * License: Apache-2.0
  */
 (function () {

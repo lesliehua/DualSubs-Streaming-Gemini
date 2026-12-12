@@ -1,7 +1,7 @@
 /*!
  * DualSubs: Streaming (Netflix + Apple TV, Gemini AI Edition for Shadowrocket) - netflix-request
- * Version: 1.0.0
- * Built: 2026-12-12T15:18:47.428Z
+ * Version: 1.0.1
+ * Built: 2026-12-12T19:23:07.918Z
  * License: Apache-2.0
  */
 (function () {
@@ -1973,7 +1973,7 @@ async function processNetflixResponse({ request, response, settings, httpRequest
 		maxChars: settings.GeminiMaxChars,
 		concurrency: settings.GeminiConcurrency,
 		timeout: settings.GeminiTimeout,
-		largeEpisodeDeadlineMs: 5500,
+		largeEpisodeDeadlineMs: 10000,
 		fallbackToFree: settings.FallbackToFree,
 		httpRequest,
 		log: msg => log.warn(msg),
@@ -2230,7 +2230,7 @@ if (typeof $request !== "undefined" && typeof $response === "undefined" && typeo
 	const isInternal = Boolean(getHeader($request.headers, "X-DualSubs-Internal"));
 	const rangeMatch = !isInternal && reqMethod === "GET" && reqUa.includes("AppleCoreMedia") ? reqRange.match(/^bytes=(\d+)-(\d+)$/i) : null;
 
-	if (!rangeMatch || Number(rangeMatch[1]) < 150 || Number(rangeMatch[2]) > 1500000 || Number(rangeMatch[2]) - Number(rangeMatch[1]) + 1 > 160000) {
+	if (!rangeMatch || Number(rangeMatch[1]) < 150 || Number(rangeMatch[2]) > 3000000 || Number(rangeMatch[2]) - Number(rangeMatch[1]) + 1 > 260000) {
 		$done({});
 	} else {
 		const knownRanges = loadKnownSegmentRanges();
