@@ -1,0 +1,17 @@
+{
+  "name": "dualsubs-streaming-gemini",
+  "version": "1.0.0",
+  "description": "Zero-dependency Shadowrocket Gemini AI bilingual subtitle modules for Netflix (App + Web) and Apple TV (Native App)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/all.test.mjs",
+    "dev": "node tools/dev-server.mjs",
+    "probe": "node tools/probe-server.mjs",
+    "bench": "node tools/bench-gemini.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "Apache-2.0"
+}
